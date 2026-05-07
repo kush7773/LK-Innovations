@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="LK Innovation — Luxury textile manufacturer in Bangalore. Silk, cotton, linen and blended fabrics with 17 years of precision manufacturing.">
+<title>LK Innovation — Engineered for Luxury. Woven for the World.</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Jost:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+<!-- ░░ LOADER ░░ -->
+<div id="loader">
+  <div class="loader-inner">
+    <div class="loader-logo">
+      <span class="ll-lk">LK</span>
+      <span class="ll-inn">INNOVATION</span>
+    </div>
+    <div class="loader-bar-wrap">
+      <div class="loader-bar-fill" id="loaderBar"></div>
+    </div>
+    <div class="loader-count" id="loaderCount">0</div>
+  </div>
+  <div class="loader-wipe" id="loaderWipe"></div>
+</div>
+
+<!-- ░░ CURSOR ░░ -->
+<div class="c-ring" id="cRing"></div>
+<div class="c-dot"  id="cDot"></div>
+
+<!-- ░░ SCROLL PROGRESS ░░ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ░░ NAV ░░ -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo" data-cursor="link">
+    <span class="nl-lk">LK</span>
+    <span class="nl-inn">INNOVATION</span>
+  </a>
+  <div class="nav-pill" id="navPill">Est. 2008 · Bangalore</div>
+  <ul class="nav-links">
+    <li><a href="#about"    data-cursor="link">About</a></li>
+    <li><a href="#factory"  data-cursor="link">Factory</a></li>
+    <li><a href="#products" data-cursor="link">Products</a></li>
+    <li><a href="#process"  data-cursor="link">Process</a></li>
+    <li><a href="#founder"  data-cursor="link">Founder</a></li>
+    <li><a href="#contact"  class="nav-cta" data-cursor="btn">Enquire</a></li>
+  </ul>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about"    onclick="closeMobileMenu()">About</a></li>
+    <li><a href="#factory"  onclick="closeMobileMenu()">Factory</a></li>
+    <li><a href="#products" onclick="closeMobileMenu()">Products</a></li>
+    <li><a href="#process"  onclick="closeMobileMenu()">Process</a></li>
+    <li><a href="#founder"  onclick="closeMobileMenu()">Founder</a></li>
+    <li><a href="#quality"  onclick="closeMobileMenu()">Quality</a></li>
+    <li><a href="#contact"  onclick="closeMobileMenu()">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 1. HERO -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="hero" class="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-watermark" aria-hidden="true">LK</div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="he-line"></span>
+      <span>Est. 2008 &nbsp;·&nbsp; Bangalore, India</span>
+    </div>
+    <h1 class="hero-h1">
+      <span class="h1-line"><span class="h1-inner"><em>Engineered</em></span></span>
+      <span class="h1-line"><span class="h1-inner">for Luxury.</span></span>
+      <span class="h1-line"><span class="h1-inner">Woven for</span></span>
+      <span class="h1-line"><span class="h1-inner">the <em>World.</em></span></span>
+    </h1>
+    <p class="hero-sub">Silk, cotton, linen &amp; blended luxury fabrics crafted with<br>17 years of precision manufacturing expertise.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-fill magnetic" data-cursor="btn">Partner With Us</a>
+      <a href="#factory" class="btn-ghost magnetic" data-cursor="btn">See the Factory ↓</a>
+    </div>
+  </div>
+
+  <div class="hero-stats">
+    <div class="hstat">
+      <div class="hstat-n"><span class="count-up" data-target="17">0</span>+</div>
+      <div class="hstat-l">Years of Excellence</div>
+    </div>
+    <div class="hstat-divider"></div>
+    <div class="hstat">
+      <div class="hstat-n"><span class="count-up" data-target="10" data-suffix="K+">0</span></div>
+      <div class="hstat-l">Metres / Month</div>
+    </div>
+    <div class="hstat-divider"></div>
+    <div class="hstat">
+      <div class="hstat-n"><span class="count-up" data-target="10">0</span></div>
+      <div class="hstat-l">Rapier Looms</div>
+    </div>
+    <div class="hstat-divider"></div>
+    <div class="hstat">
+      <div class="hstat-n">100%</div>
+      <div class="hstat-l">Make-to-Order</div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span class="sc-label">Scroll</span>
+    <div class="sc-track"><div class="sc-thumb"></div></div>
+  </div>
+</section>
+
+<!-- ░░ MARQUEE ░░ -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-row marquee-fwd">
+    <div class="marquee-inner">
+      <div class="marquee-content">
+        <span>SILK DUPION</span><span class="ms">✦</span>
+        <span>INDIAN DUPION</span><span class="ms">✦</span>
+        <span>THIN SILK</span><span class="ms">✦</span>
+        <span>TAFFETA</span><span class="ms">✦</span>
+        <span>SATIN</span><span class="ms">✦</span>
+        <span>TWILL</span><span class="ms">✦</span>
+        <span>STRIPES &amp; CHECKS</span><span class="ms">✦</span>
+        <span>RIB STRUCTURES</span><span class="ms">✦</span>
+        <span>SPECIAL WEAVES</span><span class="ms">✦</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span>SILK DUPION</span><span class="ms">✦</span>
+        <span>INDIAN DUPION</span><span class="ms">✦</span>
+        <span>THIN SILK</span><span class="ms">✦</span>
+        <span>TAFFETA</span><span class="ms">✦</span>
+        <span>SATIN</span><span class="ms">✦</span>
+        <span>TWILL</span><span class="ms">✦</span>
+        <span>STRIPES &amp; CHECKS</span><span class="ms">✦</span>
+        <span>RIB STRUCTURES</span><span class="ms">✦</span>
+        <span>SPECIAL WEAVES</span><span class="ms">✦</span>
+      </div>
+    </div>
+  </div>
+  <div class="marquee-row marquee-bwd">
+    <div class="marquee-inner">
+      <div class="marquee-content">
+        <span>BANGALORE · INDIA</span><span class="ms">—</span>
+        <span>LUXURY TEXTILES</span><span class="ms">—</span>
+        <span>17+ YEARS</span><span class="ms">—</span>
+        <span>10 RAPIER LOOMS</span><span class="ms">—</span>
+        <span>100% MAKE TO ORDER</span><span class="ms">—</span>
+        <span>NO MOQ LIMITS</span><span class="ms">—</span>
+        <span>EUROPE · NORTH AMERICA · ASIA</span><span class="ms">—</span>
+      </div>
+      <div class="marquee-content" aria-hidden="true">
+        <span>BANGALORE · INDIA</span><span class="ms">—</span>
+        <span>LUXURY TEXTILES</span><span class="ms">—</span>
+        <span>17+ YEARS</span><span class="ms">—</span>
+        <span>10 RAPIER LOOMS</span><span class="ms">—</span>
+        <span>100% MAKE TO ORDER</span><span class="ms">—</span>
+        <span>NO MOQ LIMITS</span><span class="ms">—</span>
+        <span>EUROPE · NORTH AMERICA · ASIA</span><span class="ms">—</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 2. ABOUT / COMPANY DESCRIPTION -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="about" class="about-section">
+  <div class="about-left">
+    <div class="about-giant">
+      <span class="count-up" data-target="17">0</span>
+    </div>
+    <div class="about-giant-label">Years of<br>precision craftsmanship</div>
+    <div class="about-mini-stats">
+      <div class="ams-item">
+        <span class="ams-n count-up" data-target="10" data-suffix="K+">0</span>
+        <span class="ams-l">Metres / Month</span>
+      </div>
+      <div class="ams-item">
+        <span class="ams-n count-up" data-target="10">0</span>
+        <span class="ams-l">Rapier Looms</span>
+      </div>
+    </div>
+  </div>
+  <div class="about-right">
+    <p class="sec-label anim-up">— Who We Are</p>
+    <h2 class="about-h2 split-lines">A Boutique Manufacturing Partner for the World's Most Demanding Fabrics</h2>
+    <p class="about-body anim-up">Founded in 2008, LK Innovation is a Bangalore-based luxury textile manufacturer with deep specialisation in complex, design-intensive fabric constructions. Our fully integrated setup — from winding to warping to weaving — ensures end-to-end quality ownership over every metre we produce.</p>
+    <p class="about-body anim-up" style="margin-top:22px;">With 17+ years of precision craftsmanship across Fashion, Bridal, and Furnishings, our fabrics reach luxury markets across Europe, North America and Asia. We are now selectively building direct relationships with international design houses.</p>
+    <blockquote class="about-quote anim-up">
+      <span class="aq-mark">"</span>Every fabric is made by our hands, on our looms, in our facility — crafted without compromise.
+    </blockquote>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 3. FACTORY SETUP — HORIZONTAL SCROLL -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="factory" class="factory-section">
+  <!-- Sticky wrapper — becomes the viewport for horizontal scroll -->
+  <div class="factory-sticky" id="factorySticky">
+
+    <div class="factory-hud-top">
+      <div class="fh-label">
+        <span class="sec-label" style="margin-bottom:0;">— Our Facility</span>
+        <h2 class="factory-h2">Walk Through<br>Our <em>Factory</em></h2>
+      </div>
+      <div class="fh-counter">
+        <span id="factoryIdx">01</span>
+        <span class="fhc-sep">/</span>
+        <span>11</span>
+      </div>
+    </div>
+
+    <div class="factory-viewport">
+      <div class="factory-track" id="factoryTrack">
+
+        <div class="fphoto anim-photo" data-label="Production Floor" data-sub="The heart of LK Innovation">
+          <img src="images/IMG_7518_edited.jpg" alt="Production floor" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">01</span><span class="fpc-name">Production Floor</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Yarn Winding" data-sub="Precision from the start">
+          <img src="images/IMG_7512_edited.jpg" alt="Yarn winding" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">02</span><span class="fpc-name">Yarn Winding</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Warping Station" data-sub="Exact warp beam preparation">
+          <img src="images/IMG_7513_edited.jpg" alt="Warping station" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">03</span><span class="fpc-name">Warping Station</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Rapier Loom" data-sub="Advanced weave structures">
+          <img src="images/IMG_7519_edited.jpg" alt="Rapier loom" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">04</span><span class="fpc-name">Rapier Loom</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Weaving Detail" data-sub="Thread by thread perfection">
+          <img src="images/IMG_7563_edited.jpg" alt="Weaving detail" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">05</span><span class="fpc-name">Weaving Detail</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Loom Array" data-sub="10 rapier looms in operation">
+          <img src="images/IMG_7604_edited.jpg" alt="Loom array" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">06</span><span class="fpc-name">Loom Array</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Fabric Formation" data-sub="Where silk becomes luxury">
+          <img src="images/IMG_7605_edited.jpg" alt="Fabric formation" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">07</span><span class="fpc-name">Fabric Formation</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Production Overview" data-sub="Full floor operation">
+          <img src="images/IMG_7606_edited.jpg" alt="Production overview" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">08</span><span class="fpc-name">Production Overview</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Loom Mechanism" data-sub="Engineering meets craft">
+          <img src="images/IMG_7607_edited.jpg" alt="Loom mechanism" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">09</span><span class="fpc-name">Loom Mechanism</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Quality Inspection" data-sub="Zero-compromise checks">
+          <img src="images/IMG_7609_edited.jpg" alt="Quality inspection" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">10</span><span class="fpc-name">Quality Inspection</span></div>
+        </div>
+        <div class="fphoto anim-photo" data-label="Finished Fabric" data-sub="Ready for the world">
+          <img src="images/IMG_7610_edited.jpg" alt="Finished fabric" loading="lazy">
+          <div class="fp-caption"><span class="fpc-num">11</span><span class="fpc-name">Finished Fabric</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="factory-progress-bar">
+      <div class="factory-progress-fill" id="factoryProgressFill"></div>
+    </div>
+
+    <p class="factory-scroll-hint">← Scroll to walk through the factory →</p>
+
+  </div><!-- /factory-sticky -->
+
+  <!-- Factory specs below horizontal scroll -->
+  <div class="factory-specs">
+    <div class="fspec anim-up">
+      <div class="fspec-num">01</div>
+      <h3>In-House Winding</h3>
+      <p>Precision yarn winding for consistent tension and zero-defect bobbins feeding every loom without interruption.</p>
+    </div>
+    <div class="fspec anim-up">
+      <div class="fspec-num">02</div>
+      <h3>In-House Warping</h3>
+      <p>Exact warp beam preparation done entirely in-house — critical for multi-colour and complex fabric constructions.</p>
+    </div>
+    <div class="fspec anim-up">
+      <div class="fspec-num">03</div>
+      <h3>10 Rapier Looms</h3>
+      <p>Advanced rapier looms with double &amp; triple beam capability for complex layered weave structures at luxury grade.</p>
+    </div>
+    <div class="fspec anim-up">
+      <div class="fspec-num">04</div>
+      <h3>End-to-End QC</h3>
+      <p>Full quality inspection at every stage — from raw yarn sourcing to final fabric inspection before dispatch.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 4. PRODUCTS WE MANUFACTURE -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="products" class="products-section">
+  <div class="prod-header">
+    <p class="sec-label anim-up">— Product Portfolio</p>
+    <h2 class="prod-h2 split-lines">Where Tradition Meets Technical Mastery</h2>
+  </div>
+  <div class="prod-grid">
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-silk-dupion.png" alt="Silk Dupion fabric" loading="lazy"></div>
+        <span class="pc-num">01</span>
+        <h3 class="pc-name">Silk Dupion</h3>
+        <p class="pc-desc">Rich texture, natural sheen, characteristic slub — crafted to the exacting standards of luxury fashion houses worldwide.</p>
+        <span class="pc-tag">Signature</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-indian-dupion.png" alt="Indian Dupion fabric" loading="lazy"></div>
+        <span class="pc-num">02</span>
+        <h3 class="pc-name">Indian Dupion</h3>
+        <p class="pc-desc">Classic Indian dupion with authentic hand-woven character. Ideal for bridal, couture, and high-end furnishings.</p>
+        <span class="pc-tag">Signature</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-thin-silk.png" alt="Thin Silk fabric" loading="lazy"></div>
+        <span class="pc-num">03</span>
+        <h3 class="pc-name">Thin Silk</h3>
+        <p class="pc-desc">Delicate, lightweight silk with exceptional drape — preferred by fashion designers for linings and fluid garments.</p>
+        <span class="pc-tag">Premium</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-taffeta.png" alt="Taffeta fabric" loading="lazy"></div>
+        <span class="pc-num">04</span>
+        <h3 class="pc-name">Taffeta</h3>
+        <p class="pc-desc">Crisp, smooth plain-woven fabric with a distinctive rustle — engineered for structured silhouettes in luxury eveningwear.</p>
+        <span class="pc-tag">Luxury</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-satin.png" alt="Satin fabric" loading="lazy"></div>
+        <span class="pc-num">05</span>
+        <h3 class="pc-name">Satin</h3>
+        <p class="pc-desc">High-lustre satin weaves with flawless surface quality — produced on our rapier looms for consistent sheen across every metre.</p>
+        <span class="pc-tag">Luxury</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-twill.png" alt="Twill fabric" loading="lazy"></div>
+        <span class="pc-num">06</span>
+        <h3 class="pc-name">Twill</h3>
+        <p class="pc-desc">Diagonal-weave constructions with excellent drape and durability — available in silk, cotton and blended yarns.</p>
+        <span class="pc-tag">Premium</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-stripes.png" alt="Stripes and Checks fabric" loading="lazy"></div>
+        <span class="pc-num">07</span>
+        <h3 class="pc-name">Stripes &amp; Checks</h3>
+        <p class="pc-desc">Intricate woven stripe and check patterns executed with precision multi-colour yarn management across double beam setups.</p>
+        <span class="pc-tag">Bespoke</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-rib.png" alt="Rib Structures fabric" loading="lazy"></div>
+        <span class="pc-num">08</span>
+        <h3 class="pc-name">Rib Structures</h3>
+        <p class="pc-desc">Defined rib weave patterns for textured surfaces and dimensional fabric constructions used in fashion and furnishing.</p>
+        <span class="pc-tag">Bespoke</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+    <div class="prod-card anim-card" data-tilt>
+      <div class="pc-inner">
+        <div class="pc-img"><img src="images/prod-special.png" alt="Special Weaves fabric" loading="lazy"></div>
+        <span class="pc-num">09</span>
+        <h3 class="pc-name">Special Weaves</h3>
+        <p class="pc-desc">Fully custom weave constructions designed to your specification. If it can be woven on a rapier loom, we can build it for you.</p>
+        <span class="pc-tag">Custom</span>
+        <div class="pc-shimmer"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 5. SPECIALISATION / VALUE PROPOSITION -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="value" class="value-section">
+  <div class="value-top">
+    <p class="sec-label anim-up">— Why LK Innovation</p>
+    <h2 class="value-h2 split-lines">Why Global Brands<br>Choose Us</h2>
+    <p class="value-sub anim-up">We do one thing exceptionally — complex luxury fabrics in silk and advanced weave structures. This singular focus is our competitive edge.</p>
+  </div>
+  <div class="value-grid">
+    <div class="vcard anim-up">
+      <div class="vc-num">01</div>
+      <div class="vc-body">
+        <h3>Niche Specialisation</h3>
+        <p>We focus exclusively on complex luxury fabrics — silk dupion, advanced weave structures, precision multi-colour constructions. This depth solves problems generalist mills cannot.</p>
+      </div>
+    </div>
+    <div class="vcard anim-up">
+      <div class="vc-num">02</div>
+      <div class="vc-body">
+        <h3>MOQ Flexibility</h3>
+        <p>From sample orders to full-scale production runs — we adapt to your volume without ever compromising quality. No minimum order quantity constraints.</p>
+      </div>
+    </div>
+    <div class="vcard anim-up">
+      <div class="vc-num">03</div>
+      <div class="vc-body">
+        <h3>Reliable Partnership</h3>
+        <p>Consistent quality, on-time delivery, transparent communication for every order. As a founder-led business, personal accountability is built into every decision.</p>
+      </div>
+    </div>
+    <div class="vcard anim-up">
+      <div class="vc-num">04</div>
+      <div class="vc-body">
+        <h3>Globally Distributed</h3>
+        <p>Our fabrics reach luxury markets across Europe, North America and Asia through Bangalore's leading global networks. Now opening direct partnerships.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 6. HOW WE WORK -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="process" class="process-section">
+  <div class="process-top">
+    <p class="sec-label anim-up">— Our Process</p>
+    <h2 class="process-h2 split-lines">Simple.<br>Flexible.<br><em>Reliable.</em></h2>
+    <p class="process-sub anim-up">From your first design brief to final delivery — our streamlined 4-step process ensures precision, transparency, and zero compromise at every stage.</p>
+    <div class="process-highlights anim-up">
+      <div class="ph-item">
+        <span class="ph-icon">⏱</span>
+        <span class="ph-text">48hr Feasibility Response</span>
+      </div>
+      <div class="ph-item">
+        <span class="ph-icon">✦</span>
+        <span class="ph-text">Same-Loom Sample Matching</span>
+      </div>
+      <div class="ph-item">
+        <span class="ph-icon">◈</span>
+        <span class="ph-text">Full QC Before Dispatch</span>
+      </div>
+    </div>
+  </div>
+  <div class="process-steps">
+    <div class="pstep anim-up">
+      <div class="ps-num">01</div>
+      <div class="ps-line"></div>
+      <div class="ps-body">
+        <h3>Share Your Design Brief</h3>
+        <p>Send us your fabric requirements — construction, colour, finish, and quantity. We review and confirm feasibility within 48 hours.</p>
+      </div>
+    </div>
+    <div class="pstep anim-up">
+      <div class="ps-num">02</div>
+      <div class="ps-line"></div>
+      <div class="ps-body">
+        <h3>Sample Development</h3>
+        <p>We craft a prototype fabric sample matching your exact specifications — woven on the same looms, with the same yarn, as your final order.</p>
+      </div>
+    </div>
+    <div class="pstep anim-up">
+      <div class="ps-num">03</div>
+      <div class="ps-line"></div>
+      <div class="ps-body">
+        <h3>Review &amp; Approve</h3>
+        <p>Evaluate the sample. We refine until you are completely satisfied with the quality, hand-feel, colour accuracy, and construction.</p>
+      </div>
+    </div>
+    <div class="pstep anim-up">
+      <div class="ps-num">04</div>
+      <div class="ps-line"></div>
+      <div class="ps-body">
+        <h3>Production &amp; Delivery</h3>
+        <p>Upon approval, we manufacture your full order under the same quality conditions — with full QC inspection before every dispatch.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 7. FOUNDER / PROPRIETOR -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="founder" class="founder-section">
+  <div class="founder-img-col">
+    <div class="founder-img-wrap">
+      <div class="founder-img-inner">
+        <img src="images/founder-portrait.png" alt="Lakshmi Kumar M.T — Founder &amp; Proprietor, LK Innovation" class="founder-img">
+      </div>
+      <div class="founder-plate anim-up">
+        <div class="fp-name">Lakshmi Kumar M.T</div>
+        <div class="fp-role">Founder &amp; Proprietor, LK Innovation</div>
+      </div>
+    </div>
+  </div>
+  <div class="founder-content">
+    <p class="sec-label anim-up">— The Mind Behind the Craft</p>
+    <h2 class="founder-h2 split-lines">Meet the <em>Founder</em></h2>
+    <div class="founder-paras">
+      <p class="anim-up">Lakshmi Kumar brings over <strong>two decades of deep textile expertise</strong> to every fabric LK Innovation produces. A B.Tech in Textiles followed by an MBA gave him a rare combination — technical mastery on the loom and sharp commercial acumen in the boardroom.</p>
+      <p class="anim-up">He spent <strong>13 years at Himatsingka Seide Ltd</strong>, one of India's most respected luxury textile conglomerates, rising to Production &amp; Technical Manager. There, he developed an intimate understanding of what global luxury brands demand — in quality, consistency, and execution.</p>
+      <p class="anim-up">In 2008, he founded LK Innovation with a singular vision: to build a boutique manufacturing operation that could <strong>deliver the precision of a large mill</strong> with the flexibility and personal accountability that only a founder-led business can offer.</p>
+    </div>
+    <div class="founder-creds anim-up">
+      <span>B.Tech — Textiles</span>
+      <span>MBA</span>
+      <span>13 Yrs · Himatsingka Seide</span>
+      <span>Est. LK Innovation 2008</span>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 8. QUALITY STANDARDS -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="quality" class="quality-section">
+  <div class="quality-header">
+    <p class="sec-label anim-up">— Our Standard</p>
+    <h2 class="quality-h2 split-lines">Uncompromising<br>at Every <em>Stage</em></h2>
+    <p class="quality-sub anim-up">Quality is not a department at LK Innovation — it is the foundation of every decision, from yarn selection to final dispatch.</p>
+  </div>
+  <div class="quality-body">
+    <div class="quality-pillars">
+      <div class="qpillar anim-up">
+        <span class="qp-n">01</span>
+        <div>
+          <h3>Integrated Quality Control</h3>
+          <p>Yarn sourcing, dyeing, winding, warping, weaving — all under one roof. One team accountable for every metre, from raw fibre to finished fabric. No hand-offs, no gaps in responsibility.</p>
+        </div>
+      </div>
+      <div class="qpillar anim-up">
+        <span class="qp-n">02</span>
+        <div>
+          <h3>Precision in Complex Constructions</h3>
+          <p>Double and triple beam weaving demands exact tension calibration across every loom. Our craftspeople are trained in managing the precise conditions required for luxury-grade output.</p>
+        </div>
+      </div>
+      <div class="qpillar anim-up">
+        <span class="qp-n">03</span>
+        <div>
+          <h3>Luxury Standards — Always</h3>
+          <p>We apply the same exacting standards to a 10-metre sample order as a full production run. Luxury quality is not reserved for large orders — it is the baseline for everything we make.</p>
+        </div>
+      </div>
+    </div>
+    <div class="quality-promise anim-up">
+      <h3>Our Promise</h3>
+      <ul class="promise-list">
+        <li class="pl-item"><span class="pl-check"></span><span>Consistent weave repeat accuracy</span></li>
+        <li class="pl-item"><span class="pl-check"></span><span>Colour matching to specification</span></li>
+        <li class="pl-item"><span class="pl-check"></span><span>Zero-compromise on quality standards</span></li>
+        <li class="pl-item"><span class="pl-check"></span><span>Full fabric inspection before every dispatch</span></li>
+        <li class="pl-item"><span class="pl-check"></span><span>Same standard for samples &amp; full production runs</span></li>
+        <li class="pl-item"><span class="pl-check"></span><span>Transparent communication at every stage</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<!-- 9. CONTACT US -->
+<!-- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ -->
+<section id="contact" class="contact-section">
+  <div class="contact-glow" id="contactGlow"></div>
+  <div class="contact-inner">
+    <div class="contact-left">
+      <p class="sec-label anim-up">— Get In Touch</p>
+      <h2 class="contact-h2 split-lines">Let's Build<br>Something<br><em>Exceptional</em></h2>
+      <p class="contact-sub anim-up">We are selectively building direct relationships with the world's foremost luxury design houses. If our craftsmanship aligns with your vision, we'd welcome the conversation.</p>
+      <div class="contact-details">
+        <div class="cd-item anim-up">
+          <div class="cd-label">Location</div>
+          <div class="cd-val">Bangalore, Karnataka, India</div>
+        </div>
+        <div class="cd-item anim-up">
+          <div class="cd-label">Email</div>
+          <div class="cd-val"><a href="mailto:mtlakshmikumar@gmail.com" data-cursor="link">mtlakshmikumar@gmail.com</a></div>
+        </div>
+        <div class="cd-item anim-up">
+          <div class="cd-label">Phone</div>
+          <div class="cd-val">
+            <a href="tel:+919380988603" data-cursor="link">+91 93809 88603</a><br>
+            <a href="tel:+919986512152" data-cursor="link">+91 99865 12152</a>
+          </div>
+        </div>
+        <div class="cd-item anim-up">
+          <div class="cd-label">Response</div>
+          <div class="cd-val">Within 48 hours</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-right anim-up">
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="cf-row">
+          <div class="cf-group">
+            <input type="text" id="cfName" class="cf-input" placeholder=" " required>
+            <label for="cfName" class="cf-label">Your Name *</label>
+          </div>
+          <div class="cf-group">
+            <input type="text" id="cfCompany" class="cf-input" placeholder=" ">
+            <label for="cfCompany" class="cf-label">Company / Studio</label>
+          </div>
+        </div>
+        <div class="cf-group">
+          <input type="email" id="cfEmail" class="cf-input" placeholder=" " required>
+          <label for="cfEmail" class="cf-label">Email Address *</label>
+        </div>
+        <div class="cf-group">
+          <input type="text" id="cfFabric" class="cf-input" placeholder=" ">
+          <label for="cfFabric" class="cf-label">Fabric Interest (e.g. Silk Dupion, Taffeta…)</label>
+        </div>
+        <div class="cf-group">
+          <textarea id="cfMessage" class="cf-input cf-textarea" placeholder=" " required></textarea>
+          <label for="cfMessage" class="cf-label">Your Message *</label>
+        </div>
+        <button type="submit" class="cf-submit magnetic" data-cursor="btn" id="cfSubmit">
+          <span class="cs-text">Send Enquiry</span>
+          <span class="cs-arrow">→</span>
+          <div class="cs-loader"></div>
+        </button>
+        <div class="cf-success" id="cfSuccess">
+          <span>✦</span> Your enquiry has been sent. We'll respond within 48 hours.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ░░ FOOTER ░░ -->
+<footer class="footer">
+  <div class="foot-brand">
+    <div class="foot-lk">LK</div>
+    <div class="foot-inn">INNOVATION</div>
+  </div>
+  <div class="foot-mid">
+    <p class="foot-tag">Crafting Luxury, Thread by Thread</p>
+    <nav class="foot-nav">
+      <a href="#about">About</a>
+      <a href="#factory">Factory</a>
+      <a href="#products">Products</a>
+      <a href="#quality">Quality</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="foot-right">
+    <p>&copy; 2025 LK Innovation</p>
+    <p>Bangalore, Karnataka, India</p>
+  </div>
+</footer>
+
+<!-- ░░ WHATSAPP ░░ -->
+<a href="https://wa.me/919380988603?text=Hello%20LK%20Innovation%2C%20I%20am%20interested%20in%20your%20luxury%20fabrics." class="wa-fab" target="_blank" rel="noopener" aria-label="WhatsApp" data-cursor="btn">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 2C8.27 2 2 8.27 2 16c0 2.44.66 4.73 1.8 6.72L2 30l7.52-1.76A13.93 13.93 0 0016 30c7.73 0 14-6.27 14-14S23.73 2 16 2zm0 25.5c-2.22 0-4.3-.6-6.1-1.64l-.44-.26-4.47 1.04 1.07-4.36-.28-.45A11.46 11.46 0 014.5 16C4.5 9.6 9.6 4.5 16 4.5S27.5 9.6 27.5 16 22.4 27.5 16 27.5zm6.28-8.56c-.34-.17-2.02-1-2.34-1.11-.31-.11-.54-.17-.77.17-.23.34-.88 1.11-1.08 1.34-.2.23-.4.26-.74.09-.34-.17-1.44-.53-2.74-1.69-1.01-.9-1.69-2.01-1.89-2.35-.2-.34-.02-.52.15-.69.15-.15.34-.4.51-.6.17-.2.23-.34.34-.57.11-.23.06-.43-.03-.6-.09-.17-.77-1.86-1.06-2.55-.28-.67-.56-.58-.77-.59-.2-.01-.43-.01-.66-.01-.23 0-.6.09-.91.43-.31.34-1.2 1.17-1.2 2.86 0 1.69 1.22 3.32 1.4 3.55.17.23 2.4 3.67 5.82 5.14.81.35 1.44.56 1.93.71.81.26 1.55.22 2.13.13.65-.1 2.02-.83 2.3-1.63.29-.8.29-1.49.2-1.63-.08-.14-.31-.23-.65-.4z"/></svg>
+  <span class="wa-pulse"></span>
+</a>
+
+<!-- ░░ SCRIPTS ░░ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.23/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="8" fill="#1A1F3A"/>
+  <text x="32" y="28" text-anchor="middle" dominant-baseline="central" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#D4AF6A" letter-spacing="-1">LK</text>
+  <line x1="14" y1="40" x2="50" y2="40" stroke="#B5924C" stroke-width="0.5" opacity="0.5"/>
+  <text x="32" y="50" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="5" font-weight="400" fill="#B5924C" letter-spacing="3" opacity="0.8">INNOVATION</text>
+</svg>
